@@ -1,0 +1,169 @@
+/* ============================================
+   AI-DOMOTIQUE COMPONENT - AI & Home Automation Styles
+   ============================================ */
+
+/* AI & Domotique Section */
+.ai-domotique-section {
+  padding: var(--spacing-4xl) 0;
+  background-color: var(--color-bg-light);
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ai-domotique-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-xl);
+  width: 100%;
+}
+
+/* Placeholder Content */
+.ai-domotique-placeholder {
+  text-align: center;
+  padding: var(--spacing-4xl) var(--spacing-xl);
+}
+
+.ai-domotique-placeholder i {
+  font-size: 4rem;
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-xl);
+  display: block;
+}
+
+.ai-domotique-placeholder h3 {
+  font-size: var(--font-size-3xl);
+  color: var(--color-text-dark);
+  margin-bottom: var(--spacing-md);
+}
+
+.ai-domotique-placeholder p {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-muted);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Feature Cards Grid (for future use) */
+.ai-features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--spacing-xl);
+}
+
+.ai-feature-card {
+  background: var(--color-bg-white);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-2xl);
+  box-shadow: var(--shadow-md);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+  text-align: center;
+}
+
+.ai-feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+}
+
+.ai-feature-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(79, 172, 254, 0.1) 0%, rgba(254, 82, 162, 0.1) 100%);
+  border-radius: var(--radius-full);
+}
+
+.ai-feature-icon i {
+  font-size: 2rem;
+  color: var(--color-primary);
+}
+
+.ai-feature-title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-dark);
+  margin-bottom: var(--spacing-sm);
+}
+
+.ai-feature-description {
+  font-size: var(--font-size-base);
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Smart Home Visualization (for future use) */
+.smart-home-viz {
+  background: linear-gradient(135deg, var(--color-bg-primary) 0%, var(--color-bg-secondary) 100%);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-2xl);
+  margin-top: var(--spacing-2xl);
+  color: var(--color-text-primary);
+  text-align: center;
+}
+
+.smart-home-viz h4 {
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-lg);
+}
+
+.smart-home-icons {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-xl);
+  flex-wrap: wrap;
+}
+
+.smart-home-icons i {
+  font-size: 2rem;
+  color: var(--color-primary);
+  transition: all var(--transition-base);
+}
+
+.smart-home-icons i:hover {
+  color: var(--color-accent-cyan);
+  transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ai-domotique-section {
+    padding: var(--spacing-3xl) 0;
+    min-height: 50vh;
+  }
+  
+  .ai-domotique-placeholder i {
+    font-size: 3rem;
+  }
+  
+  .ai-domotique-placeholder h3 {
+    font-size: var(--font-size-2xl);
+  }
+}
+
+@media (max-width: 576px) {
+  .ai-domotique-section {
+    padding: var(--spacing-2xl) 0;
+    min-height: 40vh;
+  }
+  
+  .ai-domotique-placeholder {
+    padding: var(--spacing-2xl) var(--spacing-md);
+  }
+  
+  .ai-domotique-placeholder i {
+    font-size: 2.5rem;
+  }
+  
+  .smart-home-icons {
+    gap: var(--spacing-lg);
+  }
+  
+  .smart-home-icons i {
+    font-size: 1.5rem;
+  }
+}

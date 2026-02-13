@@ -1,0 +1,44 @@
+<section id="about" class="about-section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">Full-Stack Developer passionate about robust architectures</p>
+    </div>
+    
+    <div class="about-content">
+      <div class="about-intro">
+        <div class="profile-card">
+          <div class="profile-image">
+            <img src="/AA.jpg" alt="Photo de profil" class="profile-photo">
+          </div>
+          <h3 class="profile-name">{{ name }}</h3>
+          <p class="profile-title">{{ title }}</p>
+        </div>
+        
+        <div class="bio-text">
+          <p>{{ bio }}</p>
+        </div>
+      </div>
+      
+      <div class="highlights-grid">
+        <div class="highlight-card" *ngFor="let highlight of highlights">
+          <div class="highlight-icon">
+            <i class="fas {{ highlight.icon }}"></i>
+          </div>
+          <h4 class="highlight-title">{{ highlight.title }}</h4>
+          <p class="highlight-description">{{ highlight.description }}</p>
+        </div>
+      </div>
+      
+      <div class="interests-section">
+        <h3 class="interests-title">Interests</h3>
+        <div class="interests-grid">
+          <div class="interest-item" *ngFor="let interest of interests">
+            <i class="fas {{ interest.icon }}"></i>
+            <span>{{ interest.name }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

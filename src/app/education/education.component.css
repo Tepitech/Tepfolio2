@@ -1,0 +1,161 @@
+/* ============================================
+   EDUCATION COMPONENT - Education Section Styles
+   ============================================ */
+
+/* Education Section */
+.education-section {
+  padding: var(--spacing-4xl) 0;
+  background-color: var(--color-bg-white);
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.education-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-xl);
+  width: 100%;
+}
+
+/* Placeholder Content */
+.education-placeholder {
+  text-align: center;
+  padding: var(--spacing-4xl) var(--spacing-xl);
+}
+
+.education-placeholder i {
+  font-size: 4rem;
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-xl);
+  display: block;
+}
+
+.education-placeholder h3 {
+  font-size: var(--font-size-3xl);
+  color: var(--color-text-dark);
+  margin-bottom: var(--spacing-md);
+}
+
+.education-placeholder p {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-muted);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Timeline (for future use) */
+.education-timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.education-timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100%;
+  background: var(--color-primary);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 16px;
+  height: 16px;
+  background: var(--color-primary);
+  border-radius: var(--radius-full);
+  border: 3px solid var(--color-bg-white);
+  box-shadow: var(--shadow-md);
+}
+
+.timeline-content {
+  width: calc(50% - 40px);
+  background: var(--color-bg-white);
+  padding: var(--spacing-xl);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.timeline-item:nth-child(odd) .timeline-content {
+  margin-left: auto;
+}
+
+.timeline-item:nth-child(even) .timeline-content {
+  margin-right: auto;
+}
+
+.timeline-date {
+  font-size: var(--font-size-sm);
+  color: var(--color-primary);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--spacing-sm);
+}
+
+.timeline-title {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-dark);
+  margin-bottom: var(--spacing-sm);
+}
+
+.timeline-subtitle {
+  font-size: var(--font-size-base);
+  color: var(--color-text-muted);
+  margin-bottom: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .education-section {
+    padding: var(--spacing-3xl) 0;
+    min-height: 50vh;
+  }
+  
+  .education-placeholder i {
+    font-size: 3rem;
+  }
+  
+  .education-placeholder h3 {
+    font-size: var(--font-size-2xl);
+  }
+  
+  .education-timeline::before {
+    left: 20px;
+  }
+  
+  .timeline-item::before {
+    left: 20px;
+  }
+  
+  .timeline-content {
+    width: calc(100% - 50px);
+    margin-left: 50px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .education-section {
+    padding: var(--spacing-2xl) 0;
+    min-height: 40vh;
+  }
+  
+  .education-placeholder {
+    padding: var(--spacing-2xl) var(--spacing-md);
+  }
+  
+  .education-placeholder i {
+    font-size: 2.5rem;
+  }
+}

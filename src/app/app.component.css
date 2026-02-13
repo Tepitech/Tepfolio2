@@ -1,0 +1,107 @@
+/* ============================================
+   APP COMPONENT - Main Portfolio Layout
+   ============================================ */
+
+/* Portfolio Container */
+.portfolio-container {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Section Base Styles */
+section {
+  position: relative;
+  width: 100%;
+}
+
+/* Section Background Variants */
+section.py-5 {
+  padding-top: var(--spacing-4xl);
+  padding-bottom: var(--spacing-4xl);
+}
+
+section.py-5.bg-light {
+  background-color: var(--color-bg-light);
+}
+
+section.py-5.bg-white {
+  background-color: var(--color-bg-white);
+}
+
+section.py-5.bg-primary {
+  background: linear-gradient(135deg, var(--color-bg-primary) 0%, var(--color-bg-secondary) 50%, var(--color-bg-tertiary) 100%);
+}
+
+/* Hero Section - Full Viewport Height */
+#hero {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* About Section */
+#about {
+  background-color: var(--color-bg-white);
+}
+
+/* Skills Section */
+#skills {
+  background-color: var(--color-bg-light);
+}
+
+#skills .section-title,
+#skills .section-subtitle {
+  color: var(--color-text-dark);
+}
+
+/* Projects Section */
+#projects {
+  background-color: var(--color-bg-white);
+}
+
+/* AI & Domotique Section */
+#ai-domotique {
+  background-color: var(--color-bg-light);
+}
+
+#ai-domotique .section-title,
+#ai-domotique .section-subtitle {
+  color: var(--color-text-dark);
+}
+
+/* Education Section */
+#education {
+  background-color: var(--color-bg-white);
+}
+
+/* Contact Section */
+#contact {
+  background-color: var(--color-bg-light);
+}
+
+#contact .section-title,
+#contact .section-subtitle {
+  color: var(--color-text-dark);
+}
+
+/* Smooth Scroll Offset for Fixed Navigation */
+@media (scroll-behavior: smooth) {
+  html {
+    scroll-padding-top: 80px;
+  }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  section.py-5 {
+    padding-top: var(--spacing-3xl);
+    padding-bottom: var(--spacing-3xl);
+  }
+}
+
+@media (max-width: 576px) {
+  section.py-5 {
+    padding-top: var(--spacing-2xl);
+    padding-bottom: var(--spacing-2xl);
+  }
+}
